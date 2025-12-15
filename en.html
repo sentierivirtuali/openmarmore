@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Virtual Tour of Marmore Falls</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="styles.css">
+  <script src="js/jquery.js"></script>
+  <link rel="icon" href="favicom.png" type="image/png" width="32" height="32">
+</head>
+
+<body>
+  <!-- ==========================
+       1. HERO VIDEO 16:9 EDGE-TO-EDGE
+  ============================ -->
+  <div class="hero-wrapper reveal">
+    <section class="hero hero-parallax">
+      <!-- Background video -->
+      <div class="hero-video-wrapper">
+        <video
+          class="hero-video"
+          src="bg-video-loop.mp4"
+          autoplay
+          muted
+          loop
+          playsinline
+        ></video>
+      </div>
+
+      <!-- Overlay content -->
+      <div class="hero-overlay">
+        <div class="hero-top">
+          <div class="hero-logo">
+            <img
+              src="logo_w.png"
+              alt="Marmore Falls Logo"
+            />
+          </div>
+
+          <div>
+            <a class="hero-tag" href="index.html">
+              <img class="flag-icon" 
+                src="https://upload.wikimedia.org/wikipedia/commons/0/03/Flag_of_Italy.svg" 
+                width="16" height="16">
+              <span>Version</span>
+            </a>
+
+            <h1 class="hero-slogan-main">
+              Dive into the Wonder
+            </h1>
+            <p class="hero-slogan-sub">
+              Wherever you are.
+            </p>
+          </div>
+        </div>
+
+        <div class="hero-scroll">
+          <span>Scroll Down</span>
+          <div class="hero-scroll-arrow"></div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="page-shell">
+    <main>
+        <div id="ruota-schermo">
+            <p>Rotate your device to view the map</p>
+        </div>
+        <div id="mappa">
+            <img src="images/mappa_bella.png">
+            <button style="left: 09%; top: 42%" class="punto-mappa" sentiero-nome="Trail 5" onclick="showPoint('sentiero5')"></button>
+            <button style="left: 93%; top: 84%" class="punto-mappa" sentiero-nome="Trail 3" onclick="showPoint('sentiero3')"></button>
+            <button style="left: 56%; top: 45%" class="punto-mappa" sentiero-nome="Lovers' Balcony" onclick="showPoint('tunnel')"></button>
+            <button style="left: 79%; top: 63%" class="punto-mappa" sentiero-nome="Botanical Garden" onclick="showPoint('botanico')"></button>
+            <button style="left: 83%; top: 82%" class="punto-mappa" sentiero-nome="Small Pond" onclick="showPoint('laghetto')"></button>
+            <button style="left: 57%; top: 59%" class="punto-mappa" sentiero-nome="Trail 2 | Second Waterfall" onclick="showPoint('secondosalto')"></button>
+            <button style="left: 63%; top: 66%" class="punto-mappa" sentiero-nome="Trail 2 | Little Bridge" onclick="showPoint('ponticello')"></button>
+            <button style="left: 74%; top: 71%" class="punto-mappa" sentiero-nome="Butterfly House" onclick="showPoint('farfalle')"></button>
+        </div>
+    </main>
+
+    <!-- ==========================
+         3. SHORTCUT • STORIES
+    ============================ -->
+    <section class="stories-section reveal">
+      <div class="section-header">
+
+      <div class="stories-wrapper">
+        <div class="stories-header">
+          <div class="stories-header-title">Points of Interest</div>
+          <div class="stories-header-meta">
+            <span class="stories-header-dot"></span>
+            <span>10s per story • autoplay</span>
+          </div>
+        </div>
+
+        <div class="stories-progress" id="storiesProgress">
+          <div class="story-progress-bar">
+            <div class="story-progress-fill"></div>
+          </div>
+          <div class="story-progress-bar">
+            <div class="story-progress-fill"></div>
+          </div>
+          <div class="story-progress-bar">
+            <div class="story-progress-fill"></div>
+          </div>
+          <div class="story-progress-bar">
+            <div class="story-progress-fill"></div>
+          </div>
+        </div>
+
+        <div class="story-carousel" id="storyCarousel">
+          <div class="story-track">
+            <article class="story-card active" data-index="0">
+              <div class="story-image">
+                <img src="balcone.webp" alt="Balcony" />
+                <div class="story-gradient"></div>
+              </div>
+              <div class="story-meta">
+                <div class="story-title">
+                  <span>Lovers' Balcony</span>
+                  <span class="story-label">Immersive Path</span>
+                </div>
+                <p class="story-description">
+                  Iconic viewpoint reached through a tunnel carved into the rock, offering a spectacular view of the waterfall.
+                </p>
+                <div class="story-cta-row">
+                  <a class="story-play-btn" data-story="0" href="https://my.matterport.com/show/?m=pfFBudq6MNA">
+                    <span class="story-play-icon">
+                      <svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+                        <polygon fill="currentColor" points="5,4 12,8 5,12" />
+                      </svg>
+                    </span>
+                    <span>Play</span>
+                  </a>
+                  <span class="story-duration">10s</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="story-card active" data-index="0">
+              <div class="story-image">
+                <img src="images/farfalle.png" alt="Butterfly House" />
+                <div class="story-gradient"></div>
+              </div>
+              <div class="story-meta">
+                <div class="story-title">
+                  <span>Butterfly House</span>
+                  <span class="story-label">Panoramic Tour</span>
+                </div>
+                <p class="story-description">
+                  Immersive greenhouse with a path among tropical plants where free-flying butterflies create a vibrant natural atmosphere.
+                </p>
+                <div class="story-cta-row">
+                  <a class="story-play-btn" data-story="0" href="https://my.matterport.com/show/?m=4jdzaGLpUzU">
+                    <span class="story-play-icon">
+                      <svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+                        <polygon fill="currentColor" points="5,4 12,8 5,12" />
+                      </svg>
+                    </span>
+                    <span>Play</span>
+                  </a>
+                  <span class="story-duration">10s</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="story-card active" data-index="0">
+              <div class="story-image">
+                <img src="images/laghetto.png" alt="Small Pond" />
+                <div class="story-gradient"></div>
+              </div>
+              <div class="story-meta">
+                <div class="story-title">
+                  <span>Water Lily Pond</span>
+                  <span class="story-label">Immersive Experience</span>
+                </div>
+                <p class="story-description">
+                  Small pond surrounded by greenery and water lilies, perfect for relaxing and observing nature.
+                </p>
+                <div class="story-cta-row">
+                  <a class="story-play-btn" data-story="0" href="https://my.matterport.com/show/?m=tBx6MmDqxss">
+                    <span class="story-play-icon">
+                      <svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+                        <polygon fill="currentColor" points="5,4 12,8 5,12" />
+                      </svg>
+                    </span>
+                    <span>Play</span>
+                  </a>
+                  <span class="story-duration">10s</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="story-card active" data-index="0">
+              <div class="story-image">
+                <img src="images/orto.png" alt="Botanical Garden" />
+                <div class="story-gradient"></div>
+              </div>
+              <div class="story-meta">
+                <div class="story-title">
+                  <span>Botanical Garden</span>
+                  <span class="story-label">Immersive Experience</span>
+                </div>
+                <p class="story-description">
+                  Natural area with paths among local plants and greenery, designed to explore the park’s biodiversity in a calm and engaging way.
+                </p>
+                <div class="story-cta-row">
+                  <a class="story-play-btn" data-story="0" href="https://my.matterport.com/show/?m=Sw4cJZcKiMw">
+                    <span class="story-play-icon">
+                      <svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+                        <polygon fill="currentColor" points="5,4 12,8 5,12" />
+                      </svg>
+                    </span>
+                    <span>Play</span>
+                  </a>
+                  <span class="story-duration">10s</span>
+                </div>
+              </div>
+            </article>
+
+        <div class="stories-nav">
+          <span>Swipe or drag to change story</span>
+        </div>
+
+        <div class="trails-section">
+          <div class="section-header" style="margin-bottom:8px;">
+            <div>
+              <div class="section-title" style="font-size:0.95rem;">Trails</div>
+              <div class="section-subtitle" style="font-size:0.82rem;">
+                Select the trail you want to explore in the tour.
+              </div>
+            </div>
+          </div>
+
+          <div class="trails-grid">
+            <button class="trail-btn trail-1">
+              <div class="trail-left">
+                <span class="trail-pill">1</span>
+                <span class="trail-name">Red Trail</span>
+              </div>
+              <div class="trail-chevron">
+                <svg viewBox="0 0 20 20" width="16" height="16">
+                  <path fill="currentColor" d="M7.3 3.3a1 1 0 0 0 0 1.4L11.6 9l-4.3 4.3a1 1 0 1 0 1.4 1.4l5-5a1 1 0 0 0 0-1.4l-5-5a1 1 0 0 0-1.4 0Z"/>
+                </svg>
+              </div>
+            </button>
+
+            <button class="trail-btn trail-2">
+              <div class="trail-left">
+                <span class="trail-pill">2</span>
+                <span class="trail-name">Blue Trail</span>
+              </div>
+              <div class="trail-chevron">
+                <svg viewBox="0 0 20 20" width="16" height="16">
+                  <path fill="currentColor" d="M7.3 3.3a1 1 0 0 0 0 1.4L11.6 9l-4.3 4.3a1 1 0 1 0 1.4 1.4l5-5a1 1 0 0 0 0-1.4l-5-5a1 1 0 0 0-1.4 0Z"/>
+                </svg>
+              </div>
+            </button>
+
+            <button class="trail-btn trail-3">
+              <div class="trail-left">
+                <span class="trail-pill">3</span>
+                <span class="trail-name">Green Trail</span>
+              </div>
+              <div class="trail-chevron">
+                <svg viewBox="0 0 20 20" width="16" height="16">
+                  <path fill="currentColor" d="M7.3 3.3a1 1 0 0 0 0 1.4L11.6 9l-4.3 4.3a1 1 0 1 0 1.4 1.4l5-5a1 1 0 0 0 0-1.4l-5-5a1 1 0 0 0-1.4 0Z"/>
+                </svg>
+              </div>
+            </button>
+
+            <button class="trail-btn trail-5">
+              <div class="trail-left">
+                <span class="trail-pill">5</span>
+                <span class="trail-name">Orange Trail</span>
+              </div>
+              <div class="trail-chevron">
+                <svg viewBox="0 0 20 20" width="16" height="16">
+                  <path fill="currentColor" d="M7.3 3.3a1 1 0 0 0 0 1.4L11.6 9l-4.3 4.3a1 1 0 1 0 1.4 1.4l5-5a1 1 0 0 0 0-1.4l-5-5a1 1 0 0 0-1.4 0Z"/>
+                </svg>
+              </div>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section reveal">
+      <div class="section-header">
+        <div>
+          <div class="section-title">SHORT CUT</div>
+          <div class="section-subtitle">
+            Everything you need to plan your visit, in one tap.
+          </div>
+        </div>
+      </div>
+
+      <div class="cta-grid">
+        <a href="https://www.cascatadellemarmore.info" target="_blank" rel="noopener noreferrer" class="cta-btn">
+          <div class="cta-btn-icon">
+            <svg viewBox="0 0 24 24">
+              <path fill="currentColor" d="M12 2a4 4 0 0 0-4 4c0 3.07 4 8 4 8s4-4.93 4-8a4 4 0 0 0-4-4Zm0 5.5A1.5 1.5 0 1 1 13.5 6 1.5 1.5 0 0 1 12 7.5Z"/>
+              <path fill="currentColor" d="M6 22a1 1 0 0 1-.92-1.39l2-5A1 1 0 0 1 8 15h8a1 1 0 0 1 .92.61l2 5A1 1 0 0 1 18 22Z" opacity=".9"/>
+            </svg>
+          </div>
+          <div class="cta-btn-content">
+            <div class="cta-btn-title">How to reach the Falls</div>
+            <div class="cta-btn-desc">
+              Official directions, parking, and main entrances.
+            </div>
+          </div>
+          <div class="cta-btn-chevron">
+            <svg viewBox="0 0 20 20">
+              <path fill="currentColor" d="M7.3 3.3a1 1 0 0 0 0 1.4L11.6 9l-4.3 4.3a1 1 0 1 0 1.4 1.4l5-5a1 1 0 0 0 0-1.4l-5-5a1 1 0 0 0-1.4 0Z"/>
+            </svg>
+          </div>
+        </a>
+
+        <a href="#https://cascatadellemarmore.eventim-inhouse.it/webshop/webticket/productiondetail?eventsView=calendar&productionId=1" class="cta-btn">
+          <div class="cta-btn-icon">
+            <svg viewBox="0 0 24 24">
+              <path fill="currentColor" d="M4 7a2 2 0 0 1 2-2h12a1 1 0 0 1 .8.4l1.6 2.13A1 1 0 0 1 20.6 9 2 2 0 0 0 20 13a2 2 0 0 0 .6 4.05 1 1 0 0 1 .8 1.62L19.2 20.8A1 1 0 0 1 18.4 21H6a2 2 0 0 1-2-2Z"/>
+              <path fill="#ffffff" fill-opacity=".85" d="M10 8h1v8h-1Zm3 0h1v8h-1Z"/>
+            </svg>
+          </div>
+          <div class="cta-btn-content">
+            <div class="cta-btn-title">Book Tickets Online</div>
+            <div class="cta-btn-desc">
+              Buy your ticket in advance and skip the line.
+            </div>
+          </div>
+          <div class="cta-btn-chevron">
+            <svg viewBox="0 0 20 20">
+              <path fill="currentColor" d="M7.3 3.3a1 1 0 0 0 0 1.4L11.6 9l-4.3 4.3a1 1 0 1 0 1.4 1.4l5-5a1 1 0 0 0 0-1.4l-5-5a1 1 0 0 0-1.4 0Z"/>
+            </svg>
+          </div>
+        </a>
+
+        <a href="#chi-siamo" class="cta-btn">
+          <div class="cta-btn-icon">
+            <svg viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="9" fill="currentColor" opacity=".98"/>
+              <path fill="#ffffff" d="M11 10h2v7h-2Zm1-5a1.3 1.3 0 1 0 0 2.6A1.3 1.3 0 0 0 12 5Z"/>
+            </svg>
+          </div>
+          <div class="cta-btn-content">
+            <div class="cta-btn-title">About Us</div>
+            <div class="cta-btn-desc">
+              Learn about the project behind the virtual tour and the team who created it.
+            </div>
+          </div>
+          <div class="cta-btn-chevron">
+            <svg viewBox="0 0 20 20">
+              <path fill="currentColor" d="M7.3 3.3a1 1 0 0 0 0 1.4L11.6 9l-4.3 4.3a1 1 0 1 0 1.4 1.4l5-5a1 1 0 0 0 0-1.4l-5-5a1 1 0 0 0-1.4 0Z"/>
+            </svg>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <footer class="reveal">
+      <div class="footer-inner">
+        <div class="footer-logos">
+          <div class="footer-logo-slot"><img src="itt.png" height="40"></div>
+          <div class="footer-logo-slot"><img src="marmore.png"></div>
+          <div class="footer-logo-slot"><img src="cea.png" height="40"></div>
+          <div class="footer-logo-slot"><img src="rekordata.png"></div>
+        </div>
+        <div class="footer-credits">
+          <span><br>© 2025 ITT Terni. All rights reserved.</span>
+        </div>
+      </div>
+    </footer>
+
+    <section id="chi-siamo" class="reveal" style="margin-top: 48px;">
+      <div class="section-header">
+        <div>
+          <div class="section-subtitle">
+          </div>
+        </div>
+      </div>
+      <p style="font-size:0.92rem; color:var(--text-muted);">
+        OpenMarmore is an innovative project by the Technical Technological Institute “Allievi-Sangallo” of Terni, created by a group of students aiming to enhance the natural heritage of Marmore Falls through advanced digital technologies.
+        The initiative involves the 3D scanning of park trails using Matterport Pro 3 technology, creating immersive virtual paths accessible to everyone, especially people with mobility challenges.
+        The goal is to make the experience of the Falls inclusive, realistic, and engaging, expanding opportunities for knowledge and participation.
+        OpenMarmore is a concrete example of how school, territory, and technology can come together to create value, innovation, and accessibility.
+      </p>
+    </section>
+
+    <div class="footer-credits">
+      <span><br>Media Partner</span> 
+      <div class="footer-logo-2"><img src="3blaze.png" height="40"></div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+  <script src="js/script.js"></script>
+
+  <dialog id="mappa-modale">
+    <div class="flex-horizontal">
+        <img id="mappa-modale-img">
+        <div class="flex-vertical">
+            <div class="flex-horizontal">
+                <h1 id="mappa-modale-titolo"></h1>
+                <span id="mappa-modale-close" onclick="$('#mappa-modale')[0].close()">&times;</span>
+            </div>
+            <a id="mappa-modale-link" target="_blank">Visit</a>
+            <p id="mappa-modale-descrizione"></p>
+        </div>
+    </div>
+  </dialog>
+
+</body>
+</html>

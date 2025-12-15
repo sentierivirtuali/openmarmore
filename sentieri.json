@@ -1,0 +1,58 @@
+{
+    "sentiero5": {
+        "id": "sentiero5",
+        "nome": "Sentiero 5",
+        "descrizione": "Percorso panoramico che attraversa boschi e terrazze naturali, offrendo viste ampie sul fiume Nera e sul parco delle Marmore.",
+        "link": "https://my.matterport.com/show/?m=JTsEVahtueA",
+        "img": "images/sentiero5.png"
+    },
+    "farfalle": {
+        "id": "farfalle",
+        "nome": "Casa delle Farfalle",
+        "descrizione": "Serra tropicale con farfalle libere, piante esotiche e un percorso didattico immersivo dedicato alla biodiversità.",
+        "link": "https://my.matterport.com/show/?m=4jdzaGLpUzU",
+        "img": "images/farfalle.png"
+    },
+    "sentiero3": {
+        "id": "sentiero3",
+        "nome": "Sentiero 3",
+        "descrizione": "Itinerario nel bosco che costeggia il fiume Velino offrendo scorci ravvicinati sulla cascata e sulla natura circostante.",
+        "link": "https://my.matterport.com/show/?m=W3FEJuMpACR",
+        "img": "images/sentiero3.png"
+    },
+    "tunnel": {
+        "id": "tunnel",
+        "nome": "Balcone degli Innamorati",
+        "descrizione": "Suggestiva piattaforma raggiungibile tramite tunnel che porta a pochi metri dal getto della cascata principale.",
+        "link": "https://my.matterport.com/show/?m=pfFBudq6MNA",
+        "img": "images/tunnel.png"
+    },
+    "botanico": {
+        "id": "botanico",
+        "nome": "Giardino Botanico",
+        "descrizione": "Area verde dedicata alla flora locale con percorsi educativi, collezioni vegetali e punti panoramici naturali.",
+        "link": "https://my.matterport.com/show/?m=Sw4cJZcKiMw",
+        "img": "images/orto.png"
+    },
+    "laghetto": {
+        "id": "laghetto",
+        "nome": "Laghetto",
+        "descrizione": "Piccolo specchio d'acqua immerso nel verde, ideale per una sosta tranquilla lungo il percorso naturalistico.",
+        "link": "https://my.matterport.com/show/?m=tBx6MmDqxss",
+        "img": "images/laghetto.png"
+    },
+    "secondosalto": {
+        "id": "secondosalto",
+        "nome": "Sentiero 2 | Secondo Salto",
+        "descrizione": "Punto panoramico che affaccia sul secondo salto della cascata, con vista potente sull'acqua e sulla gola.",
+        "link": "https://my.matterport.com/show/?m=YAzz2awToFL",
+        "img": "images/zombo.png"
+    },
+    "ponticello": {
+        "id": "ponticello",
+        "nome": "Sentiero 2 | Ponticello",
+        "descrizione": "Passerella panoramica immersa nel bosco che permette di osservare da vicino il corso dell’acqua e la valle.",
+        "link": "https://my.matterport.com/show/?m=8T5SN7hn66g",
+        "img": "images/ponticello.png"
+    }
+}
